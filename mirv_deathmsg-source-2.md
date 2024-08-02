@@ -5,7 +5,6 @@ This command allows to filter death notifications and to control the death notif
 * [Differences from CSGO](#differences-from-csgo-version)
 * [Command list reference](#currently-available-commands)
 * **Examples**
-  * [The display time of death notices](#the-display-time-of-death-notifications)
   * [Change players colors](#change-players-colors)
   * [Change border and background](#change-border-and-background)
   * [List players](#list-players)
