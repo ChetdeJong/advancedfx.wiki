@@ -1,4 +1,4 @@
-This command allows to filter death notifications and to control the death notification display time.
+This command allows to filter death notifications, control the death notification display time and more.
 
 **Table of Contents**
 * [Supported Games](#supported-games)
