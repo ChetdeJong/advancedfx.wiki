@@ -47,9 +47,12 @@ mirv_deathmsg colors background <option> - Control background color.
 mirv_deathmsg colors backgroundLocal <option> - Control background color of local player.
 ```
 Where `<option>` it expect color in one of following formats:
-- `default` use default game color for given element
-- `i,i,i,i` color in RGBA format e.g. `255,0,0,255` is solid red color
-- `option` one of default provided colors e.g. `red`. Use `mirv_deathmsg help colors` to see available ones.
+- `default` - use default game color for given element
+- `<0-255> <0-255> <0-255> <0-255>` - color in RGBA format e.g. `255 0 0 255` is solid red color
+- `<color>` - one of default provided colors e.g. `red`
+
+Available default colors:
+red, green, blue, yellow, cyan, magenta, white, black, 90black, 75black, 50black, 25black, 10black, transparent
 
 # Examples
 
@@ -63,8 +66,8 @@ It will make CT color and T color in death messages white and red respectively.
 ## Change border and background
 
 ```
-mirv_deathmsg colors border 255,255,0,255
-mirv_deathmsg colors backgroundLocal 0,0,0,192
+mirv_deathmsg colors border 255 255 0 255
+mirv_deathmsg colors backgroundLocal 0 0 0 192
 ```
 It will make border of "local" player yellow and background of "local" player 75% black
 
