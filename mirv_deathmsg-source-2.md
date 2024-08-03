@@ -52,6 +52,7 @@ Where `<option>` it expect color in one of following formats:
 - `<color>` - one of default provided colors e.g. `red`
 
 Available default colors:
+
 red, green, blue, yellow, cyan, magenta, white, black, 90black, 75black, 50black, 25black, 10black, transparent
 
 # Examples
